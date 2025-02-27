@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "213555917154",
+    "firebase_url": "https://homeautomation-5115d-default-rtdb.firebaseio.com",
+    "project_id": "homeautomation-5115d",
+    "storage_bucket": "homeautomation-5115d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213555917154:android:728ffd9387d2399008fc3b",
+        "android_client_info": {
+          "package_name": "com.example.home_automation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOAi3eKg_dRSqdTUQbjzaCcgqDDpZxv6E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
