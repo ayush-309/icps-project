@@ -69,7 +69,7 @@ class _AppliancePriorityState extends State<AppliancePriority> {
                 bottom: 0,
                 child: Padding(
                   padding: const EdgeInsets.all(8.0),
-                  child: Container(
+                  child: SizedBox(
                     width: 162, // Adjust the width as needed
                     child: TextField(
                       controller: _ratingController,
@@ -92,7 +92,7 @@ class _AppliancePriorityState extends State<AppliancePriority> {
             submitRatingData();
           },
           style: ButtonStyle(
-            backgroundColor: MaterialStateProperty.all(
+            backgroundColor: WidgetStateProperty.all(
               const Color.fromARGB(51, 32, 26, 1),
             ),
           ),

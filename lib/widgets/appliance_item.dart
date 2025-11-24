@@ -83,7 +83,7 @@ class _ApplianceItemState extends State<ApplianceItem> {
                 toggleApplianceState();
               },
               style: ButtonStyle(
-                backgroundColor: MaterialStateProperty.all(
+                backgroundColor: WidgetStateProperty.all(
                   const Color.fromARGB(51, 27, 22, 0),
                 ),
               ),

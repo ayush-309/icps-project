@@ -4,7 +4,7 @@ import 'package:home_automation/models/appliance.dart';
 import 'package:http/http.dart' as http;
 
 class ApplianceScheduler extends StatefulWidget {
-  ApplianceScheduler({Key? key, required this.appliance}) : super(key: key);
+  const ApplianceScheduler({Key? key, required this.appliance}) : super(key: key);
 
   final Appliance appliance;
 
@@ -29,7 +29,7 @@ class _ApplianceSchedulerState extends State<ApplianceScheduler> {
     _timeController = TextEditingController();
     _selectedTime = _calculateInitialTime();
     // Set the timer for a more reasonable interval (e.g., 1 minute)
-    _timer = Timer.periodic(Duration(minutes: 1), _checkScheduledTask);
+    _timer = Timer.periodic(const Duration(minutes: 1), _checkScheduledTask);
   }
 
   DateTime _calculateInitialTime() {

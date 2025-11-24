@@ -69,7 +69,7 @@ class _ApplianceEnergyState extends State<ApplianceEnergy> {
                 bottom: 0,
                 child: Padding(
                   padding: const EdgeInsets.all(8.0),
-                  child: Container(
+                  child: SizedBox(
                     width: 175, // Adjust the width as needed
                     child: TextField(
                       controller: _ratingController,
@@ -92,7 +92,7 @@ class _ApplianceEnergyState extends State<ApplianceEnergy> {
             submitRatingData();
           },
           style: ButtonStyle(
-            backgroundColor: MaterialStateProperty.all(
+            backgroundColor: WidgetStateProperty.all(
               const Color.fromARGB(51, 32, 26, 1),
             ),
           ),

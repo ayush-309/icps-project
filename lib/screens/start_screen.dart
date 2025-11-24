@@ -101,7 +101,7 @@ class StartScreen extends StatelessWidget {
           onTap: () {
             Navigator.of(context).push(
               MaterialPageRoute(
-                builder: (ctx) => EnergyScreen(),
+                builder: (ctx) => const EnergyScreen(),
               ),
             );
           },
